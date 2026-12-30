@@ -1,4 +1,4 @@
-# Dream Green Manager v0.5
+# Dream Green Manager v0.7
 
 - Ștergere cu confirmare pentru clienți și lucrări; lucrările se șterg împreună cu înregistrările asociate, clienții numai după eliminarea lucrărilor.
 - Restanțe: lucrare finalizată și neîncasată integral SAU scadență depășită.
@@ -18,3 +18,14 @@ Selector în antet: Automat (urmează tema iPhone), Luminos, Dark (negru cu card
 - Import local de fișier vCard (.vcf) în formularul Clienți, cu nume, telefon, e-mail, adresă și observații. Utilizatorul verifică și salvează manual; nu există acces direct la agenda iOS.
 - Pictograme cu fundal negru pentru ecranul principal și favicon. iOS poate păstra pictograma veche în cache.
 - Baza de date IndexedDB rămâne neschimbată.
+
+
+## v0.7 – ecranul Azi, backup și reparații
+- Azi: programul zilei, clienți de sunat, restanțe și butoane rapide pentru cheltuială, încasare, activitate și programare.
+- Backup prin meniul de partajare iOS (dacă este disponibil), memento după 7 zile și comparație înainte de restaurare.
+- Câmpurile numerice acceptă zecimale (125,50 lei; 7,5 ore).
+- Rapoarte: banii și zilele se numără după data înregistrării, nu după anul începerii lucrării.
+- Semnalarea încasărilor peste valoarea lucrării.
+- Calendar: programările viitoare primele, cele trecute separat.
+- La semnal slab, aplicația se deschide din copia locală după 3 secunde.
+- Baza de date și formatul backup-ului rămân neschimbate față de v0.6.
